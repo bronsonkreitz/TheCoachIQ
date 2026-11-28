@@ -55,4 +55,4 @@ CoachIQ gives coaches a simple, affordable tool to organize their teams and data
 | Charlie Erickson | Slides and Final Presentation |
 
 ## Course
-Final project for (course name), (school), (semester and year).
+Final project for ENTI 333, University of Calgary, Fall-2026.
