@@ -16,7 +16,7 @@ CoachIQ gives coaches a simple, affordable tool to organize their teams and data
 - Coaching demo mode to try the app quickly
 
 ## Live Demo
-- App: (add your published Replit link here)
+- Website: https://thecoachiq.replit.app
 - Video walkthrough: (add when recorded)
 - Blog post: (add when published)
 
