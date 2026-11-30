@@ -21,10 +21,10 @@ CoachIQ gives coaches a simple, affordable tool to organize their teams and data
 - Blog post: (add when published)
 
 ## Screenshots
-<img width="950" height="580" alt="image" src="https://github.com/user-attachments/assets/7e258b20-e0af-49a9-a5e7-73e8bc1bdfd9" />
-<img width="1061" height="629" alt="image" src="https://github.com/user-attachments/assets/23c268a0-0200-4ee1-ad3e-ffaba537925f" />
-<img width="1115" height="653" alt="image" src="https://github.com/user-attachments/assets/8ef31b96-9b63-4f26-a028-3f34319d7cc6" />
-
+<img width="1064" height="565" alt="image" src="https://github.com/user-attachments/assets/4d835e66-a053-4ba2-8a3c-023e02f42ff7" />
+<img width="1032" height="422" alt="image" src="https://github.com/user-attachments/assets/b6b77be5-b603-4ecc-8ef1-3e76bcb2c765" />
+<img width="961" height="461" alt="image" src="https://github.com/user-attachments/assets/9cfb73f9-3c5c-4875-b625-673c6bcf04a8" />
+<img width="1027" height="631" alt="image" src="https://github.com/user-attachments/assets/1a82e1fe-6110-4e6a-bd13-c51d2e29fd0a" />
 
 ## Tech Stack
 - Built with Replit and AI-assisted development (Replit Agent)
