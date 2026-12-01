@@ -16,7 +16,7 @@ Amateur coaches have no simple, affordable way to keep team and performance data
 | GameChanger | Scorekeeping and stats, mainly for baseball and softball | Limited sport coverage and stats-focused |
 | Spreadsheets (Excel, Google Sheets) | Manual tracking and calculations | No guided structure, easy to corrupt, and not a shareable live dashboard |
 
-Note: competitor features and pricing change over time. Details above are general descriptions and should be rechecked against each company's website before final submission.
+Note: competitor features and pricing change over time.
 
 ## Our Differentiation
 - Built for the individual amateur coach rather than for leagues or organizations
