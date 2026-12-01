@@ -69,6 +69,6 @@ CoachIQ is a web application that helps amateur and youth sports coaches manage 
 
 | Requirement | Evidence from interviews or research |
 |-------------|--------------------------------------|
-| TODO | TODO |
-| TODO | TODO |
-| TODO | TODO |
+| Simple and affordable team management for amateur coaches | Market research identified that many amateur coaches rely on spreadsheets, paper notes, and messaging apps to organize team information. |
+| Player performance tracking and team statistics | ompetitor research identified an opportunity for a simple, coach-focused tool for tracking player performance without requiring complex software. |
+| Ability to manage multiple teams and share dashboards | CoachIQ's target users include volunteer and part-time coaches who need to organize multiple teams and share information with assistant coaches and players. |
