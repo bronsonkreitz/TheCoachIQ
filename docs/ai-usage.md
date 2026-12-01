@@ -6,23 +6,27 @@
 |------|---------|
 | Replit Agent | Building and modifying the application, updating dependencies, adding data validation and local persistence features |
 | Claude | Guidance on GitHub setup and drafting documentation |
-| TODO (other tools, e.g. ChatGPT) | TODO |
+| ChatGPT | Brainstorming the CoachIQ concept, developing the PRD, conducting market research, and improving project documentation. |
 
 ## Where AI Helped
-- Ideation: TODO describe what you asked AI and what ideas came out
-- Market research: TODO describe how AI helped identify competitors or structure the analysis
-- Building: Replit Agent generated the project structure, API client, data validation, and local persistence features
-- Documentation: AI helped draft the README and the documents in this folder
+- Ideation: ChatGPT helped brainstorm the CoachIQ concept, identify problems faced by amateur coaches, and develop potential app features.
+- Market research: ChatGPT helped identify competitors such as TeamSnap, SportsEngine, Hudl, and GameChanger, and organize our market research and differentiation strategy.
+- Building: Replit Agent generated the project structure, API client, data validation, and local persistence features.
+- Documentation: ChatGPT and Claude helped draft the PRD, README, market research, and project documentation.
 
 ## Where Humans Led
-- Conversations and interviews with real coaches
-- Product decisions and feature prioritization
-- Reviewing, testing, and correcting AI-generated output
+- Conducting conversations and interviews with real coaches to understand their needs.
+- Making final product decisions and prioritizing features.
+- Reviewing, testing, and correcting AI-generated code and content.
+- Deciding the overall direction, design, and functionality of CoachIQ.
 
 ## Example Prompts
-1. TODO: paste a real prompt you gave Replit Agent
-2. TODO: paste another real prompt
+1. "Develop a detailed Product Requirements Document (PRD) for CoachIQ, an application designed for amateur and volunteer sports coaches. Include the main features, target customers, user problems, application functionality, and technical requirements. Format it as one comprehensive prompt that can be used in Replit to build the application."
+
+2. "Review the existing CoachIQ application and improve its functionality, data validation, and local data persistence. Ensure coaches can manage multiple teams, track player performance, and access organized team dashboards while keeping the application simple and easy to use."
 
 ## Challenges and Lessons Learned
-- TODO: describe a time AI produced something incorrect and how the team fixed it
-- TODO: describe what the team would do differently next time
+- AI development tools are be expensive, and generating, testing, and refining code often required more time and credits than expected.
+- AI-generated code was not always perfect and required regular testing, reviewing, and correcting to ensure everything worked properly.
+- Having a detailed and accurate Product Requirements Document (PRD) before starting development makes a significant difference. The clearer the original plan, the fewer mistakes and changes are needed later.
+- AI can speed up development, but human involvement is still necessary to make decisions, test features, identify errors, and ensure the final product meets expectations.
