@@ -22,8 +22,8 @@ CoachIQ is a TypeScript web application built with Replit and AI-assisted develo
 4. If saved data is found to be damaged, it is preserved rather than overwritten.
 
 ## Deployment
-The app is published through Replit.
-Live link: TODO
+The website is published through Replit.
+Live link: https://thecoachiq.replit.app/
 
 ## Diagram
 Browser -> Frontend (validation) -> Browser storage
