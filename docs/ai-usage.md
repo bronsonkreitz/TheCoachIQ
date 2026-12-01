@@ -21,7 +21,7 @@
 - Deciding the overall direction, design, and functionality of CoachIQ.
 
 ## Example Prompts
-1. "Develop a detailed Product Requirements Document (PRD) for CoachIQ, an application designed for amateur and volunteer sports coaches. Include the main features, target customers, user problems, application functionality, and technical requirements. Format it as one comprehensive prompt that can be used in Replit to build the application."
+1. "Develop a detailed PRD for CoachIQ, an application designed for amateur and volunteer sports coaches. Include the main features, target customers, user problems, application functionality, and technical requirements. Format it as one comprehensive prompt that can be used in Replit to build the application."
 
 2. "Review the existing CoachIQ application and improve its functionality, data validation, and local data persistence. Ensure coaches can manage multiple teams, track player performance, and access organized team dashboards while keeping the application simple and easy to use."
 
