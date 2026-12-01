@@ -28,10 +28,16 @@ Note: competitor features and pricing change over time. Details above are genera
 - Demo mode so a new coach can try the app immediately without entering data
 
 ## Market Size
-TODO: Add two or three sourced statistics, for example the number of youth sports participants in Canada or the US and the size of the sports management software market. Include the source name and link for each one. Do not include a number without a source.
+CoachIQ targets a large youth sports market, with 72% of Canadian children aged 5–17 participating in sports in 2025, according to CFLRI. The Government of Canada also reported approximately 3.88 million Canadian children and youth enrolled in sports during 2024–2025. Globally, the sports management software market was valued at approximately US$4.3 billion in 2025 by Grand View Research. These figures demonstrate a significant opportunity for CoachIQ to provide simple, affordable team management and performance tracking tools for amateur coaches.
 
 ## Is the Market Saturated?
 The sports software market has many tools for scheduling, registration, and communication, and a few for video analysis. Far fewer products focus on lightweight performance tracking and dashboards for the individual amateur coach. CoachIQ targets that gap by staying simple, affordable, and coach-focused rather than competing as a full league management platform.
 
 ## Sources
-TODO: List the links you used for competitor information and market statistics.
+### Sources
+
+1. Canadian Fitness and Lifestyle Research Institute. (2025). *Nature of sport participation among children and youth.* https://cflri.ca/publications/sport-participation/children-and-youth/
+
+2. Government of Canada. (2025). *Departmental Results Report 2024–2025 – Canadian Heritage.* https://www.canada.ca/en/canadian-heritage/corporate/publications/plans-reports/departmental-results-report-2024-2025.html
+
+3. Grand View Research. (2026). *Sports Management Software Market Size, Share & Trends Analysis Report.* https://www.grandviewresearch.com/industry-analysis/sports-management-software-market-report
