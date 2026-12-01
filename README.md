@@ -18,7 +18,7 @@ CoachIQ gives coaches a simple, affordable tool to organize their teams and data
 ## Live Demo
 - Website: https://thecoachiq.replit.app
 - Video walkthrough: https://www.youtube.com/watch?v=epaSnkJQ7HQ
-- Blog post: (add when published)
+- Blog post: https://medium.com/@cole.bannister8/building-coachiq-coach-smarter-win-the-details-25542f70b63c 
 
 ## Screenshots
 <img width="1064" height="565" alt="image" src="https://github.com/user-attachments/assets/4d835e66-a053-4ba2-8a3c-023e02f42ff7" />
@@ -30,7 +30,8 @@ CoachIQ gives coaches a simple, affordable tool to organize their teams and data
 - Built with Replit and AI-assisted development (Replit Agent)
 - TypeScript
 - pnpm workspace (monorepo)
-
+- Chatgpt
+- Claude
 ## Running Locally
 1. Clone this repository
 2. Install dependencies: `pnpm install`
