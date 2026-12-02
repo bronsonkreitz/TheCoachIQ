@@ -38,11 +38,10 @@ CoachIQ gives coaches a simple, affordable tool to organize their teams and data
 - **Version Control:** GitHub
 - **AI-Assisted Development:** Replit Agent, ChatGPT, and Claude
 ## Running Locally
-1. Clone this repository
+1. Clone this repository.
 2. Install dependencies: `pnpm install`
-3. Start the app: `pnpm run dev`
-4. Never commit real API keys or passwords. Use environment variables or Replit Secrets.
-
+3. Start CoachIQ: `pnpm --filter @workspace/coach-iq run dev`
+4. Run tests: `pnpm --filter @workspace/coach-iq test`
 ## Market Research and Requirements
 - [Market Research](docs/market-research.md)
 - [Customer Interviews](docs/customer-interviews.md)
