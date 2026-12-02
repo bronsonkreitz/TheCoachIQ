@@ -27,11 +27,16 @@ CoachIQ gives coaches a simple, affordable tool to organize their teams and data
 <img width="1027" height="631" alt="image" src="https://github.com/user-attachments/assets/1a82e1fe-6110-4e6a-bd13-c51d2e29fd0a" />
 
 ## Tech Stack
-- Built with Replit and AI-assisted development (Replit Agent)
-- TypeScript
-- pnpm workspace (monorepo)
-- Chatgpt
-- Claude
+- **Development Platform:** Replit
+- **Frontend Framework:** React
+- **Build Tool:** Vite
+- **Programming Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **UI Components:** Radix UI and shadcn-style components
+- **Testing:** Vitest
+- **Package Management:** pnpm workspace (monorepo)
+- **Version Control:** GitHub
+- **AI-Assisted Development:** Replit Agent, ChatGPT, and Claude
 ## Running Locally
 1. Clone this repository
 2. Install dependencies: `pnpm install`
