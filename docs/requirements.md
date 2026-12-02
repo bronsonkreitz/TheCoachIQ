@@ -17,12 +17,12 @@ CoachIQ is a web application that helps amateur and youth sports coaches manage 
 - Secondary: Assistant coaches, players, and parents who view shared dashboards
 
 ## 4. User Stories
-- As a coach, I want to create and manage multiple teams so that I can keep everything in one place.
-- As a coach, I want to record player and game data so that I can track performance over time.
-- As a coach, I want a dashboard so that I can quickly spot trends.
-- As a coach, I want to share a live dashboard so that my assistants and players see the same information.
-- As a coach, I want warnings when my data cannot be saved so that I never lose my work.
-- As a new user, I want a demo mode so that I can try the app before entering real data.
+- As a coach, I want to organize player information so I can keep team records in one place.
+- As a coach, I want to record player and game data so I can track performance over time.
+- As a coach, I want a dashboard so I can identify performance trends.
+- As a coach, I want warnings when my data cannot be saved so I can protect my work.
+- As a new user, I want a demo mode so I can try the application before entering data.
+- As a coach, I want AI-generated lineup suggestions while retaining final decision-making control.
 
 ## 5. Functional Requirements
 
